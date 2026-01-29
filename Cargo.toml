@@ -1,0 +1,11 @@
+[package]
+name = "toml-format"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+glob = "0.3"
+similar = "2"
+taplo = "0.14"
